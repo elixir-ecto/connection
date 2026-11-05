@@ -45,7 +45,7 @@ defmodule Connection.Mixfile do
 
   defp package do
     %{
-      licenses: ["Apache 2.0"],
+      licenses: ["Apache-2.0"],
       links: %{"GitHub" => "https://github.com/elixir-ecto/connection"}
     }
   end
